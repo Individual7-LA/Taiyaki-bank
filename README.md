@@ -7,6 +7,6 @@ The goal is to allow people to use assets in their games and have more freedom i
 This is a video game due to the fact that to get the points (bits) which you pay for assets with, you have to do minigames such as snake, tictactoe, and memory cards. 
 
 AI DISCLOSURE:
-There will be no AI code used on this project, but ai did guide me through creating it.
+There will be no AI code used on this project, but ai did guide me through creating some of it.
 
 Final note: this is a game, i prooomise, it is a game.
