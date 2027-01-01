@@ -2,7 +2,8 @@
 
 <title>Taiyaki Bank</title>
 
-<button onclick="pay()">Paid!</button>
+<button onclick="earn(10)">10 bits</button>
+<button onclick = "pay(10)">-10</button>
 <style>
 
 .shop {
@@ -15,10 +16,18 @@
 }
 
 </style>
-
+<p>Balance: <span id= "balance">0</span></p>
 <div class = "shop">
-   <div class="item">asset 1</div>
+   <div class="item">
+      asset 1
+      <button onclick="pay(10)">10 bits</button>
+   </div>
    <div class = "item">asset 1</div>
+   
+   <div class="item">
+      asset 2
+      <button onclick
+   </div>
 </div>
 
 
@@ -28,11 +37,12 @@
 
    function earn() {
       balance = balance + 10;
-      document.getElementId("balance").textContent = balance;
+      document.getElementById("balance").textContent = balance;
    }
 
+
    
-   function pay() {
+   function pay(price) {
       balance = balance - price;
       document.getElementById("balance").textContent = balance;
 
