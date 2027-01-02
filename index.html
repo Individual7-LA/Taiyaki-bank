@@ -11,12 +11,31 @@
    gap:10px;
 }
 .item {
-   border: 2px solid black;
-   padding: 10px
+   padding: 10px;
+   background: grey;
+   border-radius: 10px;
+}
+body {
+   background: #1b3a6b;
+   color: white;
+}
+button {
+   background: green;
+   color: black;
+   border: none;
+   padding: 2px 8px;
+}
+button:hover {
+   background: #ffd27a;
+
+}
+#balance {
+   font-size: 30px;
+   color: black;
 }
 
 </style>
-<p>Balance: <span id= "balance">0</span></p>
+<p>Balance: <span id= "balance">-10</span></p>
 <div class = "shop">
    <div class="item">
       asset 1
@@ -32,7 +51,7 @@
 
 
 <script>
-   let balance =0;
+   let balance = 0;
 
    function earn() {
       balance = balance + 10;
